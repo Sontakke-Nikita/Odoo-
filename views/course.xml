@@ -1,0 +1,28 @@
+<odoo>
+    <record id="view_course_tree" model="ir.ui.view">
+        <field name="name">proj.course.list</field>
+        <field name="model">proj.course</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="code"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_course_form" model="ir.ui.view">
+        <field name="name">proj.course.form</field>
+        <field name="model">proj.course</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="code"/>
+                        <field name="student_ids"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

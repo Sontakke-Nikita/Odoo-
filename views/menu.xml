@@ -1,0 +1,30 @@
+<odoo>
+
+    <!-- Root Menu -->
+    <menuitem id="menu_school_root" name="Student Management"/>
+
+    <!-- ACTIONS FIRST -->
+    <record id="action_student" model="ir.actions.act_window">
+        <field name="name">Students</field>
+        <field name="res_model">proj.student</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_course" model="ir.actions.act_window">
+        <field name="name">Courses</field>
+        <field name="res_model">proj.course</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- MENUS AFTER ACTION -->
+    <menuitem id="menu_student"
+              name="Students"
+              parent="menu_school_root"
+              action="action_student"/>
+
+    <menuitem id="menu_course"
+              name="Courses"
+              parent="menu_school_root"
+              action="action_course"/>
+
+</odoo>
